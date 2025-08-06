@@ -1,0 +1,33 @@
+# CLI and UI
+typer[all]>=0.9.0
+rich>=13.0.0
+
+# Video processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Vision models (BLIP-2, LLaVA)
+transformers>=4.35.0
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=9.0.0
+accelerate>=0.20.0  # For model loading optimization
+
+# Audio transcription
+openai-whisper>=20231117  # For Whisper
+
+# HTTP requests for API calls
+requests>=2.31.0
+
+# Language model APIs (optional)
+openai>=1.0.0
+anthropic>=0.18.0
+
+# JSON and data handling
+pydantic>=2.0.0
+
+# System utilities
+pathlib
+
+# Optional: Better performance
+# torch[cuda]  # Uncomment for CUDA support if available
